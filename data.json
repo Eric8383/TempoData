@@ -1,5 +1,5 @@
 {
- "at": "2026-12-21T06:14:25Z",
+ "at": "2026-12-21T11:46:41Z",
  "days": [
   {
    "date": "2026-12-21",
@@ -19,55 +19,65 @@
    "prob": 100,
    "prev": {
     "color": "rouge",
-    "prob": 45
+    "prob": 100
    },
    "official": true
   },
   {
    "date": "2026-12-23",
-   "color": "blanc",
+   "color": "rouge",
    "sure": false,
-   "prob": 40,
+   "prob": 97,
    "prev": {
-    "color": "rouge",
-    "prob": 84
+    "color": "blanc",
+    "prob": 40
    }
   },
   {
    "date": "2026-12-24",
    "color": "bleu",
    "sure": false,
-   "prob": 50,
+   "prob": 88,
    "prev": {
     "color": "bleu",
-    "prob": 69
+    "prob": 50
    }
   },
   {
    "date": "2026-12-25",
    "color": "bleu",
    "sure": false,
-   "prob": 92,
+   "prob": 98,
    "prev": {
     "color": "bleu",
-    "prob": 60
+    "prob": 92
    }
   },
   {
    "date": "2026-12-26",
    "color": "bleu",
    "sure": false,
-   "prob": 95,
+   "prob": 96,
    "prev": {
     "color": "bleu",
-    "prob": 88
+    "prob": 95
    }
   },
   {
    "date": "2026-12-27",
    "color": "bleu",
    "sure": true,
-   "prob": 100
+   "prob": 100,
+   "prev": {
+    "color": "bleu",
+    "prob": 100
+   }
+  },
+  {
+   "date": "2026-12-28",
+   "color": "bleu",
+   "sure": false,
+   "prob": 70
   }
  ],
  "stats": {
@@ -75,7 +85,7 @@
   "red_left": 17,
   "white_left": 24,
   "score": 74,
-  "score_prev": 78,
+  "score_prev": 74,
   "ok": 14,
   "checked": 19,
   "uncertain": 5
