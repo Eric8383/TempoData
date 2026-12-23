@@ -1,17 +1,6 @@
 {
- "at": "2026-12-22T11:47:36Z",
+ "at": "2026-12-23T08:01:17Z",
  "days": [
-  {
-   "date": "2026-12-22",
-   "color": "rouge",
-   "sure": true,
-   "prob": 100,
-   "prev": {
-    "color": "rouge",
-    "prob": 100
-   },
-   "official": true
-  },
   {
    "date": "2026-12-23",
    "color": "bleu",
@@ -26,12 +15,13 @@
   {
    "date": "2026-12-24",
    "color": "bleu",
-   "sure": false,
-   "prob": 85,
+   "sure": true,
+   "prob": 100,
    "prev": {
     "color": "bleu",
     "prob": 88
-   }
+   },
+   "official": true
   },
   {
    "date": "2026-12-25",
@@ -84,10 +74,10 @@
   "red_month": 1,
   "red_left": 17,
   "white_left": 24,
-  "score": 70,
-  "score_prev": 74,
-  "ok": 14,
-  "checked": 20,
+  "score": 71,
+  "score_prev": 70,
+  "ok": 15,
+  "checked": 21,
   "uncertain": 5
  }
 }
