@@ -1,17 +1,6 @@
 {
- "at": "2026-12-23T13:32:07Z",
+ "at": "2026-12-24T06:01:04Z",
  "days": [
-  {
-   "date": "2026-12-23",
-   "color": "bleu",
-   "sure": true,
-   "prob": 100,
-   "prev": {
-    "color": "bleu",
-    "prob": 100
-   },
-   "official": true
-  },
   {
    "date": "2026-12-24",
    "color": "bleu",
