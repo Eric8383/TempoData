@@ -1,5 +1,5 @@
 {
- "at": "2026-12-25T10:00:56Z",
+ "at": "2026-12-25T11:46:05Z",
  "days": [
   {
    "date": "2026-12-25",
@@ -19,7 +19,7 @@
    "prob": 100,
    "prev": {
     "color": "bleu",
-    "prob": 95
+    "prob": 100
    },
    "official": true
   },
@@ -40,7 +40,7 @@
    "prob": 40,
    "prev": {
     "color": "blanc",
-    "prob": 35
+    "prob": 40
    }
   },
   {
@@ -50,7 +50,7 @@
    "prob": 50,
    "prev": {
     "color": "blanc",
-    "prob": 35
+    "prob": 50
    }
   },
   {
@@ -60,14 +60,24 @@
    "prob": 64,
    "prev": {
     "color": "rouge",
-    "prob": 50
+    "prob": 64
    }
   },
   {
    "date": "2026-12-31",
    "color": "blanc",
    "sure": false,
-   "prob": 73
+   "prob": 73,
+   "prev": {
+    "color": "blanc",
+    "prob": 73
+   }
+  },
+  {
+   "date": "2027-01-01",
+   "color": "bleu",
+   "sure": true,
+   "prob": 100
   }
  ],
  "stats": {
@@ -75,7 +85,7 @@
   "red_left": 17,
   "white_left": 24,
   "score": 73,
-  "score_prev": 71,
+  "score_prev": 73,
   "ok": 16,
   "checked": 22,
   "uncertain": 5
