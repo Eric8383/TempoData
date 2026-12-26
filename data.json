@@ -1,82 +1,10 @@
-{
- "at": "2026-12-26T06:00:53Z",
- "days": [
-  {
-   "date": "2026-12-26",
-   "color": "bleu",
-   "sure": true,
-   "prob": 100,
-   "prev": {
-    "color": "bleu",
-    "prob": 100
-   },
-   "official": true
-  },
-  {
-   "date": "2026-12-27",
-   "color": "bleu",
-   "sure": true,
-   "prob": 100,
-   "prev": {
-    "color": "bleu",
-    "prob": 100
-   }
-  },
-  {
-   "date": "2026-12-28",
-   "color": "blanc",
-   "sure": false,
-   "prob": 40,
-   "prev": {
-    "color": "blanc",
-    "prob": 40
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "color": "blanc",
-   "sure": false,
-   "prob": 50,
-   "prev": {
-    "color": "blanc",
-    "prob": 50
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "color": "rouge",
-   "sure": false,
-   "prob": 64,
-   "prev": {
-    "color": "rouge",
-    "prob": 64
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "color": "blanc",
-   "sure": false,
-   "prob": 73,
-   "prev": {
-    "color": "blanc",
-    "prob": 73
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "color": "bleu",
-   "sure": true,
-   "prob": 100
-  }
- ],
- "stats": {
-  "red_month": 1,
-  "red_left": 17,
-  "white_left": 24,
-  "score": 73,
-  "score_prev": 73,
-  "ok": 16,
-  "checked": 22,
-  "uncertain": 5
- }
-}
+{"at": "2026-12-26T11:47:00Z", "days": [
+ {"date": "2026-12-26", "color": "bleu", "sure": true, "prob": 100, "official": true, "prev": {"color": "bleu", "prob": 100}},
+ {"date": "2026-12-27", "color": "bleu", "sure": true, "prob": 100, "official": true, "prev": {"color": "bleu", "prob": 100}},
+ {"date": "2026-12-28", "color": "bleu", "sure": false, "prob": 65, "prev": {"color": "blanc", "prob": 40}},
+ {"date": "2026-12-29", "color": "blanc", "sure": false, "prob": 50, "prev": {"color": "blanc", "prob": 50}},
+ {"date": "2026-12-30", "color": "rouge", "sure": false, "prob": 99, "prev": {"color": "rouge", "prob": 64}},
+ {"date": "2026-12-31", "color": "blanc", "sure": false, "prob": 50, "prev": {"color": "blanc", "prob": 73}},
+ {"date": "2027-01-01", "color": "bleu", "sure": true, "prob": 100, "prev": {"color": "bleu", "prob": 100}},
+ {"date": "2027-01-02", "color": "blanc", "sure": false, "prob": 56}
+], "stats": {"red_month": 1, "red_left": 17, "white_left": 24, "score": 73, "score_prev": 73, "ok": 16, "checked": 22, "uncertain": 5}}
