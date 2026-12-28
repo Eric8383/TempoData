@@ -1,60 +1,82 @@
 {
- "fetched_at": "2026-12-27T11:35:53Z",
- "paris": "27/12 12h35",
+ "fetched_at": "2026-12-28T05:36:15Z",
+ "paris": "28/12 06h36",
  "files": {
   "consensus.json": {
-   "url": "https://tempo.abpq.cc/api/v1/forecast?nc=eric202612271235",
+   "url": "https://tempo.abpq.cc/api/v1/forecast?nc=eric202612280636",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:03Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "now.json": {
-   "url": "https://tempo.abpq.cc/api/v1/now?nc=eric202612271235",
+   "url": "https://tempo.abpq.cc/api/v1/now?nc=eric202612280636",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:03Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "opendpe.json": {
-   "url": "https://open-dpe.fr/assets/tempo_days_lite.json?nc=eric202612271235",
+   "url": "https://open-dpe.fr/assets/tempo_days_lite.json?nc=eric202612280636",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:04Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "caltempo_predictions.json": {
-   "url": "https://www.calendrier-tempo.fr/api/predictions?nc=eric202612271235",
+   "url": "https://www.calendrier-tempo.fr/api/predictions?nc=eric202612280636",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:05Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "officiel_j0.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2026-12-27&nc=eric202612271235",
+   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2026-12-28&nc=eric202612280636",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:03Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "officiel_j1.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2026-12-28&nc=eric202612271235",
+   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2026-12-29&nc=eric202612280636",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:04Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "stats.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/stats?nc=eric202612271235",
+   "url": "https://www.api-couleur-tempo.fr/api/stats?nc=eric202612280636",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:05Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "jours_pp.html": {
    "url": "https://jourtempo.fr/couleurs/jours-pp1-pp2/",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:04Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
   },
   "eco2mix_tr.json": {
    "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?order_by=date_heure%20desc&limit=100",
    "http": 0,
    "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:03Z",
    "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
+  },
+  "caltempo_historique.csv": {
+   "url": "https://www.calendrier-tempo.fr/historique-previsions.csv",
+   "http": 0,
+   "bytes": 0,
+   "fetched_at": "2026-12-28T05:36:04Z",
+   "error": "échec : hôte refusé par le proxy réseau de la session (HTTP 403 connect_rejected), fichier non téléchargé"
+  },
+  "seuils_pp.xlsx": {
+   "url": null,
+   "http": 0,
+   "bytes": 0,
+   "error": "échec : lien services-rte.com introuvable, jours_pp.html et jourtempo.fr non joignables (proxy 403)"
   }
  }
 }
