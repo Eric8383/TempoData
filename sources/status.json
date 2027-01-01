@@ -1,69 +1,82 @@
 {
- "fetched_at": "2026-12-31T11:35:54Z",
- "paris": "31/12 12h35",
+ "fetched_at": "2027-01-01T05:36:06Z",
+ "paris": "01/01 06h36",
  "files": {
   "consensus.json": {
-   "url": "https://tempo.abpq.cc/api/v1/forecast?nc=eric202612311235",
+   "url": "https://tempo.abpq.cc/api/v1/forecast?nc=eric202701010635",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:43",
+   "time_utc": "05:35:55",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "now.json": {
-   "url": "https://tempo.abpq.cc/api/v1/now?nc=eric202612311235",
+   "url": "https://tempo.abpq.cc/api/v1/now?nc=eric202701010635",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:43",
+   "time_utc": "05:35:55",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "opendpe.json": {
-   "url": "https://open-dpe.fr/assets/tempo_days_lite.json?nc=eric202612311235",
+   "url": "https://open-dpe.fr/assets/tempo_days_lite.json?nc=eric202701010635",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:43",
+   "time_utc": "05:35:56",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "caltempo_predictions.json": {
-   "url": "https://www.calendrier-tempo.fr/api/predictions?nc=eric202612311235",
+   "url": "https://www.calendrier-tempo.fr/api/predictions?nc=eric202701010635",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:44",
+   "time_utc": "05:35:56",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "officiel_j0.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2026-12-31&nc=eric202612311235",
+   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2027-01-01&nc=eric202701010635",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:44",
+   "time_utc": "05:35:56",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "officiel_j1.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2027-01-01&nc=eric202612311235",
+   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2027-01-02&nc=eric202701010635",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:44",
+   "time_utc": "05:35:57",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "stats.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/stats?nc=eric202612311235",
+   "url": "https://www.api-couleur-tempo.fr/api/stats?nc=eric202701010635",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:44",
+   "time_utc": "05:35:57",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "jours_pp.html": {
    "url": "https://jourtempo.fr/couleurs/jours-pp1-pp2/",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:45",
+   "time_utc": "05:35:57",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
   },
   "eco2mix_tr.json": {
    "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?order_by=date_heure%20desc&limit=100",
    "http": 0,
    "bytes": 0,
-   "time_utc": "11:35:45",
+   "time_utc": "05:35:57",
    "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
+  },
+  "caltempo_historique.csv": {
+   "url": "https://www.calendrier-tempo.fr/historique-previsions.csv",
+   "http": 0,
+   "bytes": 0,
+   "time_utc": "05:35:58",
+   "error": "échec : hôte refusé par le proxy réseau de la session (connect_rejected 403, liste d'autorisation)"
+  },
+  "seuils_pp.xlsx": {
+   "url": null,
+   "http": 0,
+   "bytes": 0,
+   "error": "non recherché : jours_pp.html indisponible (hôte jourtempo.fr refusé par le proxy)"
   }
  }
 }
