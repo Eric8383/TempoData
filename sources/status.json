@@ -1,62 +1,64 @@
 {
- "fetched_at": "2027-01-02T05:36:11Z",
- "paris": "02/01 06h36",
+ "fetched_at": "2027-01-02T11:36:09Z",
+ "paris": "02/01 12h36",
  "files": {
-  "consensus.json": {
-   "url": "https://tempo.abpq.cc/api/v1/forecast?nc=eric202701020635",
-   "http": 200,
-   "bytes": 9894
-  },
-  "now.json": {
-   "url": "https://tempo.abpq.cc/api/v1/now?nc=eric202701020635",
-   "http": 200,
-   "bytes": 432
-  },
-  "opendpe.json": {
-   "url": "https://open-dpe.fr/assets/tempo_days_lite.json?nc=eric202701020635",
-   "http": 200,
-   "bytes": 893
-  },
-  "caltempo_predictions.json": {
-   "url": "https://www.calendrier-tempo.fr/api/predictions?nc=eric202701020635",
-   "http": 200,
-   "bytes": 8349
-  },
-  "officiel_j0.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2027-01-02&nc=eric202701020635",
-   "http": 200,
-   "bytes": 83
-  },
-  "officiel_j1.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2027-01-03&nc=eric202701020635",
-   "http": 200,
-   "bytes": 85
-  },
-  "stats.json": {
-   "url": "https://www.api-couleur-tempo.fr/api/stats?nc=eric202701020635",
-   "http": 200,
-   "bytes": 226
-  },
-  "jours_pp.html": {
-   "url": "https://jourtempo.fr/couleurs/jours-pp1-pp2/",
-   "http": 200,
-   "bytes": 141179
-  },
   "eco2mix_tr.json": {
    "url": "https://odre.opendatasoft.com/api/explore/v2.1/catalog/datasets/eco2mix-national-tr/records?order_by=date_heure%20desc&limit=100",
    "http": 200,
    "bytes": 98350
   },
+  "consensus.json": {
+   "url": "https://tempo.abpq.cc/api/v1/forecast?nc=eric202701021235",
+   "http": 200,
+   "bytes": 9566
+  },
+  "officiel_j0.json": {
+   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2027-01-02&nc=eric202701021235",
+   "http": 200,
+   "bytes": 83
+  },
+  "now.json": {
+   "url": "https://tempo.abpq.cc/api/v1/now?nc=eric202701021235",
+   "http": 200,
+   "bytes": 385
+  },
+  "opendpe.json": {
+   "url": "https://open-dpe.fr/assets/tempo_days_lite.json?nc=eric202701021235",
+   "http": 200,
+   "bytes": 893
+  },
+  "officiel_j1.json": {
+   "url": "https://www.api-couleur-tempo.fr/api/joursTempo?dateJour=2027-01-03&nc=eric202701021235",
+   "http": 200,
+   "bytes": 82
+  },
+  "jours_pp.html": {
+   "url": "https://jourtempo.fr/couleurs/jours-pp1-pp2/",
+   "http": 200,
+   "bytes": 141322
+  },
+  "stats.json": {
+   "url": "https://www.api-couleur-tempo.fr/api/stats?nc=eric202701021235",
+   "http": 200,
+   "bytes": 226
+  },
+  "caltempo_predictions.json": {
+   "url": "https://www.calendrier-tempo.fr/api/predictions?nc=eric202701021235",
+   "http": 200,
+   "bytes": 8173
+  },
   "caltempo_historique.csv": {
    "url": "https://www.calendrier-tempo.fr/historique-previsions.csv",
    "http": 200,
-   "bytes": 151407
+   "bytes": 151407,
+   "fetched": "02/01 06h36 (exécution du matin, non retéléchargé)"
   },
   "seuils_pp.xlsx": {
    "url": "https://www.services-rte.com/files/live/sites/services-rte/files/parametres-2026-10-06.xlsx",
    "http": 200,
    "bytes": 126416,
-   "original_name": "parametres-2026-10-06.xlsx"
+   "original_name": "parametres-2026-10-06.xlsx",
+   "fetched": "02/01 06h36 (exécution du matin, non retéléchargé)"
   }
  }
 }
